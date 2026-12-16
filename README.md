@@ -4,7 +4,7 @@
 
 Sobre mim:
 
-- 🔭 Atualmente trabalho como Analista de dados jr na Copa Energia
+- 🔭 Atualmente trabalho como Analista de dados na Copa Energia
 - 🏠 Atualmente moro e trabalho no Brasil, SP
 - 🌱 Apaixonado pelo mundo tech
 
