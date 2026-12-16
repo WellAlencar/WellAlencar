@@ -28,7 +28,7 @@ Onde pode me encontrar:
   </a>
 </div>
 
-## Portfólio e Principais Projetos
+## Portfólio e Projetos
 ### Dashboard NBA 22-23
 <img align="right" width="500"  src="https://github.com/WellAlencar/Dashboard-NBA/blob/main/Imagens/NBA_3.png?raw=true">
 Utilizando a base de dados da temporada 2022-2023 da NBA, baixada diretamente do site Kaggle, desenvolvi um dashboard para análise exploratória das principais estatísticas de 10 jogadores que se destacaram na temporada.
